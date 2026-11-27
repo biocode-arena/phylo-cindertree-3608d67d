@@ -1,0 +1,21 @@
+{
+  "artifact_hash_scheme": "tree-v2-executable",
+  "artifact_sha256": "3608d67dd11589917973f41b84037fd4cdf3248cce76980e763863ceffeaae05",
+  "bench": "phylo",
+  "provenance": {
+    "backend": "codex",
+    "cli_version": "codex-cli 0.154.0",
+    "context": "none",
+    "development_id": "20260911T102511516760_phylo_codex_agent",
+    "harness": {
+      "name": "codex",
+      "version": "codex-cli 0.154.0"
+    },
+    "mode": "agent",
+    "model": "gpt-5.6-sol",
+    "prompt_sha256": "bd23491adf210c436fddf84c76716974aee1d402cd13077376be8a3b2793c004",
+    "reasoning_effort": "max"
+  },
+  "schema_version": 1,
+  "software": "CinderTree"
+}
